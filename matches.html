@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Matches Page | Ogofarm Community Football Agency</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        /* Matches Page Specific Styles */
+        .match-list {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr); /* Two columns for match listings */
+            gap: 15px 30px;
+            padding: 20px;
+            background-color: white; /* Light background for the list area */
+            border-radius: 5px;
+        }
+
+        .match-item {
+            padding: 10px;
+            border-bottom: 1px solid var(--border-color);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        /* Mimic the scribbled text in the wireframe */
+        .match-item .placeholder-text {
+            width: 80%;
+            height: 12px;
+            margin: 0;
+        }
+        
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <nav class="navbar">
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="players.html">Players</a></li>
+                    <li><a href="matches.html" class="active">Matches</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+
+        <section class="fixtures content-box">
+            <h2 class="section-title" style="margin-bottom: 10px;">Fixtures</h2>
+            <div class="match-list">
+                <div class="match-item"><div class="placeholder-text long"></div></div>
+                <div class="match-item"><div class="placeholder-text long"></div></div>
+                <div class="match-item"><div class="placeholder-text long"></div></div>
+                <div class="match-item"><div class="placeholder-text long"></div></div>
+                <div class="match-item"><div class="placeholder-text long"></div></div>
+                <div class="match-item"><div class="placeholder-text long"></div></div>
+                <div class="match-item"><div class="placeholder-text long"></div></div>
+                <div class="match-item"><div class="placeholder-text long"></div></div>
+            </div>
+        </section>
+
+        <section class="results content-box">
+            <h2 class="section-title" style="margin-bottom: 10px;">Results</h2>
+            <div class="match-list">
+                <div class="match-item"><div class="placeholder-text long"></div></div>
+                <div class="match-item"><div class="placeholder-text long"></div></div>
+                <div class="match-item"><div class="placeholder-text long"></div></div>
+                <div class="match-item"><div class="placeholder-text long"></div></div>
+                <div class="match-item"><div class="placeholder-text long"></div></div>
+                <div class="match-item"><div class="placeholder-text long"></div></div>
+                <div class="match-item"><div class="placeholder-text long"></div></div>
+                <div class="match-item"><div class="placeholder-text long"></div></div>
+                <div class="match-item"><div class="placeholder-text long"></div></div>
+                <div class="match-item"><div class="placeholder-text long"></div></div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <div class="social-icons">
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-facebook-f"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+        </div>
+        <p>&copy; 2025 Ogofarm Community Football Agency. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
